@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title"><title id="title">Mintbyte</title>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="12" fill="#0D0D10" stroke="#35353D"/>
+  <path d="M13 47V19H22L32 33L42 19H51V47H41V35L32 46L23 35V47Z" fill="#F3F2EF"/>
+  <path d="M48 10H54V16H48Z" fill="#FF4F9A"/>
+</svg>

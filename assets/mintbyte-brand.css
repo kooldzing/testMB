@@ -1,0 +1,25 @@
+/* Mintbyte identity. Load after the landing and checkout styles. */
+.intro-mark,
+.brand-mark,
+.brand-mark.small,
+.sm-pay-brand-mark,
+.sm-core {
+  background: transparent url('./mintbyte-mark.svg') center / contain no-repeat;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: transparent;
+  font-size: 0;
+  flex-shrink: 0;
+}
+.intro-mark span,
+.brand-mark i {
+  display: none;
+}
+.sm-core {
+  border-radius: 18px;
+  box-shadow: 8px 8px 0 #17171d;
+}
+.sm-core::after {
+  display: none;
+}
