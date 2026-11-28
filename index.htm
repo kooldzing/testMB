@@ -1,6 +1,7 @@
 <!doctype html>
-<html lang="en" class="dark"><head><meta charset="UTF-8"><meta name="mintbyte-preview-mode" content="disabled"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Mintbyte — Launch on Solana</title><meta name="description" content="Your Solana token workspace."><link rel="icon" href="./favicon.svg?v=15.2.2">  <script defer src="./assets/mintbyte-scenario.js?v=demo25-installfix-709c2cd33f33"></script>
-  <script type="module" crossorigin src="./assets/index-CI8kUnfB.js?v=pagsol-1.0.6"></script>
+<html lang="en" class="dark"><head><meta charset="UTF-8"><meta name="mintbyte-preview-mode" content="disabled">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Mintbyte — Launch on Solana</title><meta name="description" content="Your Solana token workspace."><link rel="icon" href="./favicon.svg?v=15.2.2">  <script defer src="./assets/mintbyte-scenario.js?v=demo25-installfix-709c2cd33f33"></script>
+  <script type="module" crossorigin src="./assets/index-CI8kUnfB.js?v=pagsol-1.0.9"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BdufJHDx.css?v=15.2.2">
   <link rel="stylesheet" href="./assets/spectrum-theme.css?v=15.2.2">
   <link rel="stylesheet" href="./assets/spectrum-app.css?v=15.2.2">
@@ -14,5 +15,33 @@
   <script defer src="./assets/spectrum-chart.js?v=15.2.2"></script>
   <script defer src="./assets/spectrum-coin.js?v=15.2.2"></script>
   <script defer src="./assets/spectrum-motion.js?v=15.2.2"></script>
+  <style id="mb-footer-alignment">
+    .site-shell footer.mb-site-footer {
+      display: flex !important; flex-wrap: wrap !important;
+      flex-direction: row !important; align-items: center !important;
+      justify-content: space-between !important; gap: 12px 24px !important;
+    }
+    .site-shell footer.mb-site-footer > .footer-brand,
+    .site-shell footer.mb-site-footer > p { margin: 0 !important; align-self: center !important; }
+    .site-shell footer.mb-site-footer > .mb-footer-links {
+      display: flex !important; flex-direction: row !important; flex-wrap: wrap !important;
+      align-items: center !important; justify-content: flex-end !important;
+      gap: 8px 18px !important; margin: 0 !important;
+    }
+    .site-shell footer.mb-site-footer .mb-footer-links > :is(button,a,span) {
+      display: inline-flex !important; align-items: center !important;
+      align-self: center !important; white-space: nowrap !important;
+      margin: 0 !important; padding: 0 !important; line-height: 1.4 !important;
+      font-size: inherit !important; vertical-align: middle !important;
+    }
+    @media (max-width: 640px) {
+      .site-shell footer.mb-site-footer { justify-content: center !important; text-align: center; }
+      .site-shell footer.mb-site-footer > .mb-footer-links { justify-content: center !important; }
+    }
+    .pool-development-page .empty-state { text-align: center !important; }
+    .pool-development-page .mb-pool-copy { text-align: center !important; margin-inline: auto !important; }
+    .pool-development-page .mb-pool-copy > span { display: block; }
+    .pool-development-page .mb-pool-create { display: table !important; margin: 16px auto 0 !important; }
+  </style>
 </head><body class="__variable_geist_0tvmz3h __variable_geist_mono_1diim1n antialiased"><div id="root"></div>
 </body></html>
